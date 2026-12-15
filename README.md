@@ -272,3 +272,12 @@ For issues and questions:
 - Verify your checkpoint is compatible with this release
 
 [![Star History Chart](https://api.star-history.com/svg?repos=dreamzero0/dreamzero&type=Date)](https://star-history.com/#dreamzero0/dreamzero&Date)
+
+
+## Stability Guarantees
+- `main`: active development, breaking changes can occur
+- Semver tagged releases: intended for production
+## Contributing
+New features must include tests and documentation.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
